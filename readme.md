@@ -2,6 +2,9 @@
 
 Thrivable is an exciting web application designed to help you understand the environmental impact of everyday products! By simply taking or uploading a picture of a product, you can receive an "eco-score," view its carbon footprint, and get awesome tips for more sustainable alternatives! The platform also features a global leaderboard to encourage and reward your eco-friendly choices!
 
++ **Awards:** 🏆 1st Place — KatyYouthHacks 2025 (out of 273 participants & 80 projects). Judged by engineers from Netflix, Amazon, and Meta.  
+  Check our Devpost: https://devpost.com/software/thrivable
+
 ---
 
 ## Features
